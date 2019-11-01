@@ -66,7 +66,7 @@ Example:
       {% endform %}
     </td>
     <td id="delete-button">
-      <button id="remove-{{ your_formset.prefix }}-__prefix__-row"
+      <button id="remove-{{ your_formset.prefix }}-row"
               class="delete-row btn">Delete
       </button>
     </td>
@@ -79,7 +79,7 @@ Required in your empty form:
 * **"your_formset"** should be the name of your formset.
 * Make sure the row that contains your empty form has class as **"dynamic-form-adder"**
 * Make sure the id and class for the delete form button is as given in the example empty form above
-ie; **id="remove-__prefix__-row" class="delete-row"**
+ie; **id="remove-your_formset_prefix-row" class="delete-row"**
 
 ## Finally add the button to add a new form dynamically
 Example add button:
